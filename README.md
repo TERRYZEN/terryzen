@@ -63,3 +63,15 @@ Halo! Saya **Omar Terry Putra (Terry)**, mahasiswa **Horizon University** yang m
 | **[CafeOrderingSystem](https://github.com/SIXENSES/PBO-Project_SIXENSE)** | Sistem pemesanan kafe & katering berbasis CLI dengan format mata uang Rupiah kustom. | Java CLI |
 | **[Portfolio Web](https://github.com/SIXENSES/SIXENSES-PORTOFOLIO)** | Halaman profil web *single-page* bertema modern *dark mode*. | HTML5, CSS3, ScrollReveal |
 
+### GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=TERRYZEN&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=TERRYZEN&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=TERRYZEN&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+
